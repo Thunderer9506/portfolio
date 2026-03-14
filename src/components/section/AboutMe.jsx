@@ -1,6 +1,6 @@
 export default function AboutMe() {
     return (
-        <div className="pl-3 py-10">
+        <div className="pl-3 py-5 pt-10">
             <h2 className="text-3xl font-bold pb-3">About Me</h2>
             <p>
             Hey, I'm Shaurya Srivastava — a CS student at IILM University, Greater Noida, who spends way too much time thinking about how things work under the hood.
