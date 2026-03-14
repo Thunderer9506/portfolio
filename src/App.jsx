@@ -18,7 +18,7 @@ function App() {
       />
 
       {/* Your content sits on top */}
-      <div className="relative z-10 border-x-2 border-neutral-700 w-3xl text-blue-50">
+      <div className="relative z-10 border-x-2 border-neutral-700 w-3xl text-white">
         <Header />
         <p className="text-4xl">Hello world</p>
         <Button className="mt-4">Click me</Button>
