@@ -3,6 +3,7 @@ import { InteractiveGridPattern } from "@/components/ui/interactive-grid-pattern
 import { Button } from "@/components/ui/button"
 import Header from "./components/section/Header"
 import AboutMe from "./components/section/AboutMe"
+import Experience from "./components/section/Experience"
 
 function App() {
   return (
@@ -22,6 +23,7 @@ function App() {
       <div className="relative z-10 border-x-2 border-neutral-700 w-3xl text-white">
         <Header />
         <AboutMe />
+        <Experience />
         <p className="text-4xl">Hello world</p>
         <Button className="mt-4">Click me</Button>
       </div>
