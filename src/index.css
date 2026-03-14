@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap');
 @import "tailwindcss";
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
@@ -123,6 +124,10 @@
     opacity: 0;
         }
     }
+}
+
+@theme {
+  --font-dancing: 'Dancing Script', cursive;
 }
 
 @layer base {
