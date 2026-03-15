@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button"
 import Header from "./components/section/Header"
 import AboutMe from "./components/section/AboutMe"
 import Experience from "./components/section/Experience"
+import Education from "./components/section/Education"
 
 function App() {
   return (
@@ -14,7 +15,7 @@ function App() {
         squares={[50, 50]}
         className={cn(
           "absolute inset-0 opacity-30",
-          "[mask-image:radial-gradient(ellipse_at_center,white_30%,transparent_80%)]"
+          "mask-image:radial-gradient(ellipse_at_center,white_30%,transparent_80%)]"
         )}
         squaresClassName="stroke-neutral-700 hover:fill-neutral-700"
       />
@@ -24,6 +25,7 @@ function App() {
         <Header />
         <AboutMe />
         <Experience />
+        <Education />
         <p className="text-4xl">Hello world</p>
         <Button className="mt-4">Click me</Button>
       </div>
