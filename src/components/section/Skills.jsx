@@ -14,7 +14,7 @@ export default function Skills() {
   }, [activeCategory]);
 
   return (
-    <section className="px-3 py-5">
+    <section>
       <h2 className="text-3xl font-bold pb-3">Skills</h2>
 
       <div className="w-full border-2 rounded-xl border-neutral-500 p-4">

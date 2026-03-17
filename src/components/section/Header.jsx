@@ -22,12 +22,10 @@ export default function Header() {
         />
       </div>
 
-      <h1 className="text-2xl pl-3">
-        <span className="font-bold text-3xl text-white font-dancing">Shaurya Srivastava({calculateAge("2006-05-09")})</span> | {" "}
-        <span>
-          <TypingAnimation words={titles} loop />
-        </span>
-      </h1>
+      <div className="pl-3">
+        <h1 className="my-2 font-bold text-5xl text-white font-dancing">Shaurya Srivastava({calculateAge("2006-05-09")})</h1>
+        <TypingAnimation className="text-xl text-gray-400 font-mono" words={titles} loop />
+      </div>
       
     </header>
   )

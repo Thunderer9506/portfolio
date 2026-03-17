@@ -4,7 +4,7 @@ import { Button } from "../ui/button";
 
 export default function Cta() {
     return (
-        <section className="py-10 flex flex-col items-center justify-center gap-6">
+        <section className="flex flex-col items-center justify-center gap-6">
             <h2 className="text-3xl font-bold">Call to Action</h2>
             <p className="text-lg text-gray-500 text-center w-[60%]">
                 Got something interesting to build, or just want to talk

@@ -11,14 +11,15 @@ function App() {
     <div className="bg-zinc-950 w-full flex justify-center">
       <div className="border-x-2 border-neutral-700 w-3xl text-white">
         <Header />
-        <AboutMe />
-        <Experience />
-        <Education />
-        <Skills />
-        <Cta />
-        <Footer />
+        <div className="mx-10 mb-5 flex flex-col gap-15">
+          <AboutMe />
+          <Experience />
+          <Education />
+          <Skills />
+          <Cta />
+          <Footer />
+        </div>
       </div>
-
     </div>
   )
 }
