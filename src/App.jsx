@@ -3,6 +3,7 @@ import AboutMe from "./components/section/AboutMe"
 import Experience from "./components/section/Experience"
 import Education from "./components/section/Education"
 import Skills from "./components/section/Skills"
+import Cta from "./components/section/CTA"
 
 function App() {
   return (
@@ -13,6 +14,7 @@ function App() {
         <Experience />
         <Education />
         <Skills />
+        <Cta />
       </div>
 
     </div>
