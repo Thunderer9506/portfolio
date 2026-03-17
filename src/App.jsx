@@ -4,6 +4,7 @@ import Experience from "./components/section/Experience"
 import Education from "./components/section/Education"
 import Skills from "./components/section/Skills"
 import Cta from "./components/section/CTA"
+import Footer from "./components/section/Footer"
 
 function App() {
   return (
@@ -15,6 +16,7 @@ function App() {
         <Education />
         <Skills />
         <Cta />
+        <Footer />
       </div>
 
     </div>
