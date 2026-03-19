@@ -8,15 +8,19 @@ import Cta from "./components/section/CTA"
 import Footer from "./components/section/Footer"
 import Project from "./Project"
 import Contact from "./Contact"
+import ThemeToggle from "./components/ui/theme-toggle"
+import { navigationLinks } from "./utils/Data"
+import { useTheme } from "./contexts/ThemeContext"
 
 function App() {
+  const { theme } = useTheme()
+  
   return (
-    
-      <div className="bg-zinc-950 w-full flex justify-center">
-        <div className="border-x-2 border-neutral-700 w-3xl text-white min-h-screen pb-32">
+      <div className={`w-full flex items-center justify-center transition-colors duration-500 ${theme === 'dark' ? 'bg-zinc-950' : 'bg-gray-50'}`}>
+        <div className={`border-x-2 w-3xl min-h-screen pb-32 transition-colors duration-500 ${theme === 'dark' ? 'border-neutral-700 text-white' : 'border-gray-200 text-gray-900'}`}>
           <Header />
 
-          <div className="mx-10 mt-4 mb-5">
+          <div className="mx-4 sm:mx-6 md:mx-10 lg:mx-20 mt-4 mb-5 max-w-7xl">
             <Routes>
               <Route
                 path="/"
@@ -37,22 +41,22 @@ function App() {
             </Routes>
           </div>
 
-          <div className="fixed bottom-10 left-1/2 right-1/2 -translate-x-1/2 bg-zinc-950/90 backdrop-blur-md shadow-xl shadow-black/50 w-fit rounded-full border-neutral-700 border-2 p-4 flex gap-8 text-2xl text-white">
-            <Link to="/">
-              <i className="fa-solid fa-house iconHover" data-title = "Home"/>
-            </Link>
-            <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" data-title="Blog">
-              <i className="fa-solid fa-book iconHover" data-title="Blog"/>
-            </a>
-            <Link to="/projects">
-              <i className="fa-solid fa-code iconHover" data-title="Projects"/>
-            </Link>
-            <Link to="/contact">
-              <i className="fa-solid fa-phone iconHover" data-title="Contact"/>
-            </Link>
-            <a href="https://github.com/Thunderer9506" target="_blank" rel="noopener noreferrer">
-              <i className="fa-brands fa-github iconHover" data-title="GitHub" />
-            </a>
+          <div className={`fixed bottom-4 left-1/2 right-1/2 -translate-x-1/2 backdrop-blur-md shadow-2xl w-fit rounded-full border-2 p-2 sm:p-3 flex items-center gap-1 sm:gap-2 text-lg sm:text-xl transition-all duration-500 ${theme === 'dark' ? 'bg-zinc-900/90 border-neutral-600 text-white' : 'bg-white/90 border-gray-300 text-gray-900'}`}>
+            <div className="flex items-center gap-1 sm:gap-2 px-1 sm:px-2">
+              {navigationLinks.map((link, index) => (
+                link.to ? (
+                  <Link key={index} to={link.to} className="p-1.5 sm:p-2 rounded-lg transition-all duration-300 hover:scale-110">
+                    <i className={`${link.icon} text-sm sm:text-lg iconHover`} data-title={link.name} />
+                  </Link>
+                ) : (
+                  <a key={index} href={link.href} target="_blank" rel="noopener noreferrer" className="p-1.5 sm:p-2 rounded-lg transition-all duration-300 hover:scale-110">
+                    <i className={`${link.icon} text-sm sm:text-lg iconHover`} data-title={link.name} />
+                  </a>
+                )
+              ))}
+            </div>
+            <div className={`h-6 w-px mx-1 sm:mx-2 sm:h-8 transition-colors duration-500 ${theme === 'dark' ? 'bg-neutral-600' : 'bg-gray-300'}`}></div>
+            <ThemeToggle />
           </div>
         </div>
       </div>
