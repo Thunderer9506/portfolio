@@ -32,7 +32,7 @@ export default function Education() {
                   ? 'bg-zinc-800 text-zinc-300' 
                   : 'bg-gray-200 text-gray-700'
               }`}>
-                {edu.institution.charAt(0)}
+                <i class="fa-solid fa-book-open"></i>
               </div>
             )}
           </div>
