@@ -29,6 +29,7 @@ function handleSubmit(event) {
 
 export default function ContactCard() {
     return (
+      <div className="flex items-center justify-center">
         <Card className="w-full max-w-sm dark">
           <CardHeader className="text-center">
             <CardTitle>Send Message</CardTitle>
@@ -66,5 +67,6 @@ export default function ContactCard() {
             </Button>
           </CardFooter>
         </Card>
+      </div>
     )
 }
