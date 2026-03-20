@@ -11,7 +11,7 @@ export default function Header() {
   const { theme } = useTheme()
   
   return (
-    <header className="relative w-full overflow-hidden">
+    <header id="header" className="relative w-full overflow-hidden">
       <div className="h-60 w-full md:h-80 lg:h-96">
         <img
           src={`/gifs/${randomNumberGenerator()}.gif`}
@@ -21,7 +21,7 @@ export default function Header() {
         />
       </div>
 
-      <div className="absolute right-4 md:right-15 h-32 w-32 md:h-40 md:w-40 -translate-y-1/2">
+      <div className="absolute right-4 md:right-15 h-26 w-26 md:h-40 md:w-40 -translate-y-1/2">
         <img
           src={`/pfps/${randomNumberGenerator()}.jpg`}
           alt="Shaurya Srivastava profile"
@@ -29,7 +29,7 @@ export default function Header() {
         />
       </div>
 
-      <div className="pl-3 md:pl-6 mt-16 sm:mt-20 md:mt-24">
+      <div className="pl-3 md:pl-6 mt-5">
         <h1 className={`my-2 font-bold text-2xl sm:text-3xl md:text-4xl lg:text-5xl transition-colors duration-500 font-dancing ${theme === 'dark' ? 'text-white' : 'text-gray-900'}`}>
           Shaurya Srivastava({calculateAge("2006-05-09")})
         </h1>
