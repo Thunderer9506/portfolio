@@ -17,16 +17,9 @@ export default function Skills() {
 
   return (
     <section>
-      <div className="text-center mb-8">
-        <p 
-            className={`text-xs font-medium tracking-wider mb-2 transition-colors duration-500 font-display ${theme === 'dark' ? 'text-white/30' : 'text-black/30'}`}
-        >
-            what i know
-        </p>
-        <h2 
-            className={`font-light leading-tight transition-colors duration-500 font-body ${theme === 'dark' ? 'text-slate-100' : 'text-slate-800'}`}
-            style={{ fontSize: 'clamp(2rem, 5vw, 3.5rem)', letterSpacing: '-0.03em' }}
-        >
+      <div className="mb-4">
+        <h2 className={`font-light leading-tight transition-colors duration-500 font-body ${theme === 'dark' ? 'text-slate-100' : 'text-slate-800'}`}
+            style={{ fontSize: 'clamp(2rem, 5vw, 2.5rem)', letterSpacing: '0.02em' }}>
             Skills
         </h2>
       </div>
@@ -38,13 +31,13 @@ export default function Skills() {
               key={category}
               size="lg"
               variant={activeCategory === category ? "secondary" : "primary"}
-              className={`m-1 text-lg transition-colors duration-500 ${
+              className={`font-normal p-2 text-lg transition-colors duration-500 ${
                 theme === 'dark' 
                   ? activeCategory === category 
-                    ? 'bg-white text-black' 
+                    ? 'bg-white text-black hover:bg-gray-300' 
                     : 'bg-zinc-800 text-white hover:bg-zinc-700'
                   : activeCategory === category
-                    ? 'bg-black text-white'
+                    ? 'bg-black text-white hover:bg-gray-700'
                     : 'bg-gray-200 text-black hover:bg-gray-300'
               }`}
               onClick={() => setActiveCategory(category)}
