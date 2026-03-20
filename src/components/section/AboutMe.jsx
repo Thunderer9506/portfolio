@@ -5,10 +5,7 @@ export default function AboutMe() {
     
     return (
         <div className="pt-10">
-            <div className="text-center mb-8">
-                <p className={`text-xs font-medium tracking-wider mb-2 transition-colors duration-500 font-display ${theme === 'dark' ? 'text-white/30' : 'text-black/30'}`}>
-                    about me
-                </p>
+            <div className="text-center mb-4">
                 <h2 className={`font-light leading-tight transition-colors duration-500 font-body ${theme === 'dark' ? 'text-slate-100' : 'text-slate-800'}`}
                     style={{ fontSize: 'clamp(2rem, 5vw, 3.5rem)', letterSpacing: '-0.03em' }}>
                     About Me
