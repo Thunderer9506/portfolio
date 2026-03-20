@@ -34,7 +34,7 @@ function Project() {
           {projects.map((project, index) => (
             <div 
               key={project.id}
-              className={`relative mb-8 w-full rounded-xl flex border-2 transition-colors duration-500 ${
+              className={`relative mb-8 w-full rounded-xl flex flex-col sm:flex-row border-2 transition-colors duration-500 ${
                 theme === 'dark' 
                   ? 'bg-zinc-900/50 border-neutral-800' 
                   : 'bg-white border-gray-200 shadow-lg'
@@ -52,7 +52,7 @@ function Project() {
                 {String(index + 1).padStart(2, '0')}
               </div>
 
-              <div className="w-[40%] overflow-hidden rounded-l-xl">
+              <div className="w-full sm:w-[40%] overflow-hidden rounded-t-xl sm:rounded-l-xl sm:rounded-t-none">
                 <img
                   src="/gifs/1.gif"
                   alt={project.title}
@@ -60,7 +60,7 @@ function Project() {
                   loading="lazy"
                 />
               </div>
-              <div className="w-[60%] p-4">
+              <div className="w-full sm:w-[60%] p-4">
                 <h3 className={`text-xl font-bold transition-colors duration-500 font-display mb-3 ${theme === 'dark' ? 'text-white' : 'text-gray-900'}`}>
                   {project.title}
                 </h3>
