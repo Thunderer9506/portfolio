@@ -20,42 +20,52 @@ const skillsData = {
   Frontend: [
     "React",
     "JavaScript",
-    "TypeScript",
     "HTML",
     "CSS",
+    "GSAP",
     "Tailwind",
-    "Vue",
+    "Bootstrap",
+    "Streamlit",
   ],
   Backend: [
     "Node.js",
     "Express",
     "Python",
-    "Django",
     "Flask",
-    "SQL",
-    "NoSQL",
+    "SQLite",
+    "FastAPI",
+    "PostgreSQL",
+    "MongoDB",
+    "Supabase",
+    "Firebase",
+    "Redis",
+    "Open-CV",
+    "Pandas",
+    "NumPy",
+    "Scikit-learn",
+    "Matplotlib",
+    "Seaborn"
   ],
   "Dev Tools": [
     "Git",
+    "Github",
     "Docker",
-    "Jenkins",
     "VS Code",
     "Postman",
+    "Figma"
   ],
   Languages: [
     "JavaScript",
-    "TypeScript",
     "Python",
-    "Java",
-    "C#",
-    "Go",
+    "C++",
   ],
   Other: [
     "REST APIs",
-    "GraphQL",
     "Unit Testing",
-    "CI/CD",
-    "Agile",
+    "AWS",
+    "Claude",
+    "Gemini",
+    "Ollama"
   ],
 };
 
@@ -77,9 +87,9 @@ const experience = {
     location: "Gurgaon (Remote)",
     logo: "/experience/unifiedmentor_logo.jpg",
     description: [
-      "Developed a machine learning model to predict student performance based on historical data, achieving an accuracy of 85%.",
-      "Implemented data preprocessing techniques to clean and prepare the dataset, improving model performance by 15%.",
-      "Collaborated with a team of data scientists and educators to identify key features influencing student success.",
+      "Built 5+ end-to-end ML web apps — vehicle prediction, fraud detection, heart disease, forest cover, and animal classification with full frontend + model integration.",
+      "Covered the complete ML pipeline — data preprocessing, model training, and Flask-based deployment across diverse real-world domains.",
+      "Completed a certified ML internship — gaining professional exposure to machine learning workflows beyond personal projects."
     ],
   },
   "Online Proctor Exam System": {
@@ -91,7 +101,6 @@ const experience = {
       "Led a team to develop an online proctoring system with real-time monitoring capabilities.",
       "Implemented AI-powered cheating detection using computer vision and behavioral analysis.",
       "Designed scalable architecture to handle 1000+ concurrent exam sessions.",
-      "Coordinated with stakeholders to ensure compliance with educational standards."
     ],
   }
 }
