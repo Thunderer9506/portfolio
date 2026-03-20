@@ -100,13 +100,13 @@ const education = [
   {
     institution: "IILM University",
     degree: "B.Tech in CSE Specialization in AI/ML",
-    duration: "2024-2028",
+    duration: "2024 - Present",
     logo: "/education/iilm.jpg",
   },
   {
     institution: "Ralli International School",
     degree: "12th Grade",
-    duration: "2022-2024",
+    duration: "2022 - 2024",
     logo: "/education/ralli.png",
   },
 ]
