@@ -6,12 +6,9 @@ export default function Education() {
   
   return (
     <section>
-      <div className="text-center mb-8">
-        <p className={`text-xs font-medium tracking-wider mb-2 transition-colors duration-500 font-display ${theme === 'dark' ? 'text-white/30' : 'text-black/30'}`}>
-          my background
-        </p>
+      <div className="mb-4">
         <h2 className={`font-light leading-tight transition-colors duration-500 font-body ${theme === 'dark' ? 'text-slate-100' : 'text-slate-800'}`}
-            style={{ fontSize: 'clamp(2rem, 5vw, 3.5rem)', letterSpacing: '-0.03em' }}>
+            style={{ fontSize: 'clamp(2rem, 5vw, 2.5rem)', letterSpacing: '-0.01em' }}>
             Education
         </h2>
       </div>
@@ -40,18 +37,18 @@ export default function Education() {
             )}
           </div>
 
-          <div className="flex-1">
-            <div className="flex flex-col justify-between gap-2 sm:flex-row sm:items-start sm:gap-4">
-              <div>
-                <h3 className={`text-xl font-semibold transition-colors duration-500 ${theme === 'dark' ? 'text-white' : 'text-gray-900'}`}>{edu.institution}</h3>
-                <p className={`text-sm transition-colors duration-500 ${theme === 'dark' ? 'text-gray-400' : 'text-gray-600'}`}>{edu.degree}</p>
-              </div>
+          
+          <div className="flex justify-between gap-2 w-full">
+            <div className="w-3/4 text-left">
+              <h3 className={`text-xl font-semibold transition-colors duration-500 ${theme === 'dark' ? 'text-white' : 'text-gray-900'}`}>{edu.institution}</h3>
+              <p className={`text-sm transition-colors duration-500 ${theme === 'dark' ? 'text-gray-400' : 'text-gray-600'}`}>{edu.degree}</p>
+            </div>
 
-              <div className="text-right">
-                <span className={`block text-sm font-medium transition-colors duration-500 ${theme === 'dark' ? 'text-gray-300' : 'text-gray-700'}`}>{edu.duration}</span>
-              </div>
+            <div className="text-right w-2/4">
+              <span className={`block text-sm font-medium transition-colors duration-500 ${theme === 'dark' ? 'text-gray-300' : 'text-gray-700'}`}>{edu.duration}</span>
             </div>
           </div>
+          
         </article>
       ))}
     </section>

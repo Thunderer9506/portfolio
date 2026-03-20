@@ -6,12 +6,9 @@ export default function Experience() {
   
   return (
     <section>
-      <div className="text-center mb-8">
-        <p className={`text-xs font-medium tracking-wider mb-2 transition-colors duration-500 font-display ${theme === 'dark' ? 'text-white/30' : 'text-black/30'}`}>
-          what i've done
-        </p>
+      <div className="mb-4">
         <h2 className={`font-light leading-tight transition-colors duration-500 font-body ${theme === 'dark' ? 'text-slate-100' : 'text-slate-800'}`}
-            style={{ fontSize: 'clamp(2rem, 5vw, 3.5rem)', letterSpacing: '-0.03em' }}>
+            style={{ fontSize: 'clamp(2rem, 5vw, 2.5rem)', letterSpacing: '-0.01em' }}>
             Experience
         </h2>
       </div>
@@ -41,22 +38,22 @@ export default function Experience() {
                 </div>
               )}
             </div>
-            <div className="flex-1">
-              <div className="flex flex-col justify-between gap-2 sm:flex-row sm:items-start sm:gap-4">
+            <div className="">
+              <div className="flex justify-between items-center gap-2">
                 <div>
                   <h3 className={`text-xl font-semibold transition-colors duration-500 ${theme === 'dark' ? 'text-white' : 'text-gray-900'}`}>{company}</h3>
                   <p className={`text-sm transition-colors duration-500 ${theme === 'dark' ? 'text-gray-400' : 'text-gray-600'}`}>{details.title}</p>
                 </div>
 
                 <div className="text-right">
-                  <span className={`block text-sm font-medium transition-colors duration-500 ${theme === 'dark' ? 'text-gray-300' : 'text-gray-700'}`}>{details.duration}</span>
+                  <span className={`block text-md font-medium transition-colors duration-500 ${theme === 'dark' ? 'text-gray-300' : 'text-gray-700'}`}>{details.duration}</span>
                   <span className={`block text-sm transition-colors duration-500 ${theme === 'dark' ? 'text-gray-400' : 'text-gray-600'}`}>{details.location}</span>
                 </div>
               </div>
 
               <ul className="mt-3 space-y-2 text-sm">
                 {(details.description || []).map((resp, index) => (
-                  <li key={index} className={`list-disc pl-5 transition-colors duration-500 ${theme === 'dark' ? 'text-gray-300' : 'text-gray-700'}`}>{resp}</li>
+                  <li key={index} className={`list-disc m-5 transition-colors duration-500 ${theme === 'dark' ? 'text-gray-300' : 'text-gray-700'}`}>{resp}</li>
                 ))}
               </ul>
             </div>
