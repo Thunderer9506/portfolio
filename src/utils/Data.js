@@ -3,14 +3,14 @@ const titles = ["Backend Developer", "Full Stack Developer", "Python Developer",
 const socialLinks = {
   linkedin: "https://www.linkedin.com",
   github: "https://github.com/Thunderer9506",
-  blog: "https://www.linkedin.com"
+  blog: "https://blogdojo.onrender.com/"
 };
 
 const navigationLinks = [
   { name: "Home", to: "/", icon: "fa-solid fa-house" },
-  { name: "Blog", href: socialLinks.blog, icon: "fa-solid fa-book" },
   { name: "Projects", to: "/projects", icon: "fa-solid fa-code" },
   { name: "Contact", to: "/contact", icon: "fa-solid fa-phone" },
+  { name: "Blog", href: socialLinks.blog, icon: "fa-solid fa-book" },
   { name: "GitHub", href: socialLinks.github, icon: "fa-brands fa-github" }
 ];
 
