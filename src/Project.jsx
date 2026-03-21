@@ -54,7 +54,7 @@ function Project() {
 
               <div className="w-full sm:w-[40%] overflow-hidden rounded-t-xl sm:rounded-l-xl sm:rounded-t-none">
                 <img
-                  src="/gifs/1.gif"
+                  src={project.image}
                   alt={project.title}
                   className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110"
                   loading="lazy"
@@ -82,7 +82,7 @@ function Project() {
                   ))}
                 </div>
                 <div className="flex gap-3">
-                  <a href={project.github}>
+                  <a href={project.github} target="_blank" rel="noopener noreferrer">
                     <button className={`flex-1 px-4 py-2.5 rounded-lg font-medium transition-all duration-300 hover:scale-105 hover:shadow-lg text-center text-sm ${
                       theme === 'dark'
                         ? 'bg-black text-white border border-gray-700 hover:bg-gray-900'
