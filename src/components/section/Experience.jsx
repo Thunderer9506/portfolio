@@ -34,7 +34,7 @@ export default function Experience() {
                     ? 'bg-zinc-800 text-zinc-300' 
                     : 'bg-gray-200 text-gray-700'
                 }`}>
-                  <i class="fa-solid fa-briefcase"></i>
+                  <i className="fa-solid fa-briefcase"></i>
                 </div>
               )}
             </div>
