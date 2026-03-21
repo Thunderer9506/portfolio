@@ -72,16 +72,16 @@ export default function Cta() {
                     <span className="inline-flex items-center gap-1">{appreciateCount} <Handshake className="h-4 w-4" /></span>
                 </Button>
                 </a>
-                <a className="w-full">
-                <Button className={`text-base font-medium p-5 h-full w-full flex flex-col items-center justify-center gap-1 transition-colors duration-500 ${
-                    theme === 'dark' 
-                        ? 'bg-zinc-900 text-white hover:bg-zinc-800' 
-                        : 'bg-white text-black hover:bg-gray-100'
-                }`}>
-                    <span>Gaming</span>
-                    <span className="inline-flex items-center gap-1">Section <Gamepad className="h-4 w-4" /></span>
-                </Button>
-                </a>
+                <Link to="/gaming" className="w-full">
+                    <Button className={`text-base font-medium p-5 h-full w-full flex flex-col items-center justify-center gap-1 transition-colors duration-500 ${
+                        theme === 'dark' 
+                            ? 'bg-zinc-900 text-white hover:bg-zinc-800' 
+                            : 'bg-white text-black hover:bg-gray-100'
+                    }`}>
+                        <span>Gaming</span>
+                        <span className="inline-flex items-center gap-1">Section <Gamepad className="h-4 w-4" /></span>
+                    </Button>
+                </Link>
             </div>
         </section>
     )
