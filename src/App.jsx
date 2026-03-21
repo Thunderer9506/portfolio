@@ -8,9 +8,11 @@ import Cta from "./components/section/CTA"
 import Footer from "./components/section/Footer"
 import Project from "./Project"
 import Contact from "./Contact"
+import Gaming from "./Gaming"
 import ThemeToggle from "./components/ui/theme-toggle"
 import { navigationLinks } from "./utils/Data"
 import { useTheme } from "./contexts/ThemeContext"
+
 
 function App() {
   const { theme } = useTheme()
@@ -37,6 +39,7 @@ function App() {
               />
               <Route path="/projects" element={<Project />} />
               <Route path="/contact" element={<Contact />} />
+              <Route path="/gaming" element={<Gaming />} />
               <Route path="*" element={<Navigate to="/" replace />} />
             </Routes>
           </div>
