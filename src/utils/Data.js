@@ -123,39 +123,48 @@ const education = [
 const projects = [
   {
     id: 1,
-    title: "AI-Powered Chat Application",
-    description: "A real-time chat application with AI-powered message suggestions, sentiment analysis, and smart reply features. Built with React, Node.js, and integrated with OpenAI API.",
-    image: "/projects/chat-app.png",
-    technologies: ["React", "Node.js", "Socket.io", "OpenAI", "MongoDB"],
-    github: "https://github.com/Thunderer9506/ai-chat-app",
-    liveDemo: "https://ai-chat-demo.vercel.app"
+    title: "Blog Dojo",
+    description: "BlogDojo is a simple yet elegant blog web application built with Flask and Postgresql. Designed as a personal learning project, BlogDojo lets users create, edit, and view rich-text blog posts using a Quill-powered editor.",
+    image: "project/blog-dojo.png",
+    technologies: ["Flask", "Postgresql", "Quill.js", "SQLAlchemy"],
+    github: "https://github.com/Thunderer9506/BlogDojo",
+    liveDemo: "https://blogdojo.onrender.com/"
   },
   {
     id: 2,
-    title: "E-Commerce Platform",
-    description: "Full-featured e-commerce platform with user authentication, payment processing, inventory management, and admin dashboard. Includes cart functionality and order tracking.",
-    image: "/projects/ecommerce.png",
-    technologies: ["React", "Django", "PostgreSQL", "Stripe", "Redis"],
-    github: "https://github.com/Thunderer9506/ecommerce-platform",
-    liveDemo: "https://ecommerce-demo.vercel.app"
-  },
-  {
-    id: 3,
-    title: "Task Management System",
-    description: "Collaborative task management tool with drag-and-drop functionality, real-time updates, team collaboration features, and advanced filtering options.",
-    image: "/projects/task-manager.png",
-    technologies: ["Vue.js", "Express", "PostgreSQL", "Docker", "WebSocket"],
-    github: "https://github.com/Thunderer9506/task-manager",
+    title: "Attendance Management System",
+    description: "Uses AI Face recognition to identify person and mark his/her attendance and this software made using tkinter give you full control of the database",
+    image: "/project/attendance-system.png",
+    technologies: ["Python", "OpenCV", "Tkinter", "SQLite", "PIL"],
+    github: "https://github.com/Thunderer9506/Attendance-System",
     liveDemo: null
   },
   {
+    id: 3,
+    title: "Animal Classification",
+    description: "A simple yet powerful web application built with Streamlit to classify animal images using a custom-trained YOLOv8 model. Upload an image and see the model predict which animal it is!",
+    image: "/project/animal-classification.png",
+    technologies: ["Python", "Streamlit", "YOLOv8", "OpenCV"],
+    github: "https://github.com/Thunderer9506/Animal-Classification-Website",
+    liveDemo: "https://thunderer9506-animal-classification-website-home-ao1kf2.streamlit.app/"
+  },
+  {
     id: 4,
-    title: "Weather Forecast Dashboard",
-    description: "Interactive weather dashboard with location-based forecasts, historical data visualization, severe weather alerts, and beautiful animated weather icons.",
-    image: "/projects/weather-app.png",
-    technologies: ["React", "TypeScript", "Weather API", "Chart.js", "Tailwind"],
-    github: "https://github.com/Thunderer9506/weather-dashboard",
-    liveDemo: "https://weather-demo.vercel.app"
+    title: "Pokédex",
+    description: "A modern Pokédex web app built with React and Vite. Instantly browse, search, and explore the first 151 Pokémon with detailed stats, types, and moves. Fast, responsive, and easy to use!",
+    image: "/project/pokedex.png",
+    technologies: ["React", "Vite", "PokéAPI", "Tailwind"],
+    github: "https://github.com/Thunderer9506/Pokedex",
+    liveDemo: "https://pokemon-search-webapp.netlify.app/"
+  },
+  {
+    id: 5,
+    title: "Quiz Game V3",
+    description: "A modern, full-stack quiz application powered by AI that generates dynamic questions, manages user authentication, handles payments, and provides a complete quiz experience with real-time evaluation.",
+    image: "/project/quiz-game.png",
+    technologies: ["React", "Vite", "Quiz API", "Tailwind"],
+    github: "https://github.com/Thunderer9506/Quiz_Game-V3",
+    liveDemo: "https://quiz-game-v3.onrender.com"
   }
 ]
 
