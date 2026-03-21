@@ -2,9 +2,18 @@ import { ArrowDownIcon, ArrowUpIcon, Handshake, Gamepad } from "lucide-react";
 import { Button } from "../ui/button";
 import { useTheme } from "../../contexts/ThemeContext";
 import { Link } from "react-router-dom";
+import { incrementCounter, getCurrentCount } from "../../utils/Appreciate";
+import { useState, useEffect } from "react";
 
 export default function Cta() {
     const { theme } = useTheme()
+    const [appreciateCount, setAppreciateCount] = useState(0); // start with 0
+
+    useEffect(() => {
+        getCurrentCount().then(count => {
+            if (count !== undefined) setAppreciateCount(count);
+        });
+    }, []); // runs once on mount
     
     return (
         <section className="flex flex-col items-center justify-center gap-6">
@@ -22,11 +31,13 @@ export default function Cta() {
                 Let's connect.
             </p>
             <div className="flex items-center justify-center gap-4">
+                <a href="/public/resume.pdf" target="_blank" rel="noopener noreferrer" >
                 <Button className={`text-base font-medium p-5 transition-colors duration-500 ${
                     theme === 'dark' 
                         ? 'bg-white text-black hover:bg-gray-100' 
                         : 'bg-black text-white hover:bg-gray-800'
                 }`}><ArrowDownIcon /> Resume</Button>
+                </a>
                 <Link to="/contact">
                     <Button variant="secondary" className={`text-base font-medium p-5 transition-colors duration-500 ${
                         theme === 'dark' 
@@ -52,9 +63,13 @@ export default function Cta() {
                     theme === 'dark' 
                         ? 'bg-zinc-800 text-white hover:bg-zinc-700' 
                         : 'bg-gray-200 text-black hover:bg-gray-300'
-                }`}>
+                }`} onClick={() => {
+                    incrementCounter().then(count => {
+                        if (count !== undefined) setAppreciateCount(count);
+                    });
+                }}>
                     <span>Appreciate</span>
-                    <span className="inline-flex items-center gap-1">30000 <Handshake className="h-4 w-4" /></span>
+                    <span className="inline-flex items-center gap-1">{appreciateCount} <Handshake className="h-4 w-4" /></span>
                 </Button>
                 </a>
                 <a className="w-full">
