@@ -49,11 +49,11 @@ function App() {
               {navigationLinks.map((link, index) => (
                 link.to ? (
                   <Link key={index} to={link.to} className="p-1.5 sm:p-2 rounded-lg transition-all duration-300 hover:scale-110">
-                    <i className={`${link.icon} text-sm sm:text-xl iconHover`} data-title={link.name} />
+                    <i className={`${link.icon} text-md sm:text-xl iconHover`} data-title={link.name} />
                   </Link>
                 ) : (
                   <a key={index} href={link.href} target="_blank" rel="noopener noreferrer" className="p-1.5 sm:p-2 rounded-lg transition-all duration-300 hover:scale-110">
-                    <i className={`${link.icon} text-sm sm:text-xl iconHover`} data-title={link.name} />
+                    <i className={`${link.icon} text-md sm:text-xl iconHover`} data-title={link.name} />
                   </a>
                 )
               ))}
