@@ -162,7 +162,7 @@ const projects = [
     title: "Quiz Game V3",
     description: "A modern, full-stack quiz application powered by AI that generates dynamic questions, manages user authentication, handles payments, and provides a complete quiz experience with real-time evaluation.",
     image: "/project/quiz-game.png",
-    technologies: ["React", "Vite", "Quiz API", "Tailwind"],
+    technologies: ["Flask", "Langchain", "Redis", "Postgresql"],
     github: "https://github.com/Thunderer9506/Quiz_Game-V3",
     liveDemo: "https://quiz-game-v3.onrender.com"
   }
