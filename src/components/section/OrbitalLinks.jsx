@@ -264,7 +264,7 @@ export default function OrbitLinks() {
             <a
               key={link.id}
               href={link.href}
-              target={link.href.startsWith("mailto") ? "_self" : "_blank"}
+              target={link.id === "mail" ? "_self" : "_blank"}
               rel="noopener noreferrer"
               className="orbit-icon"
               style={{
