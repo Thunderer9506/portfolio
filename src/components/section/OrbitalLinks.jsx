@@ -1,4 +1,5 @@
 import { useState, useEffect, useRef } from "react";
+import { useTheme } from "../../contexts/ThemeContext";
 
 const socialLinks = [
   {
@@ -78,6 +79,7 @@ const ORBIT_RADIUS = 120;
 const ICON_SIZE = 48;
 
 export default function OrbitLinks() {
+  const { theme } = useTheme();
   const [isPaused, setIsPaused] = useState(false);
   const [hoveredId, setHoveredId] = useState(null);
   const [angle, setAngle] = useState(0);
@@ -140,7 +142,7 @@ export default function OrbitLinks() {
         .orbit-ring {
           position: absolute;
           border-radius: 50%;
-          border: 1.5px dashed rgba(255,255,255,0.12);
+          border: 1.5px dashed ${theme === 'dark' ? 'rgba(255,255,255,0.12)' : 'rgba(0,0,0,0.12)'};
           pointer-events: none;
         }
 
@@ -155,10 +157,10 @@ export default function OrbitLinks() {
           bottom: calc(100% + 8px);
           left: 50%;
           transform: translateX(-50%);
-          background: rgba(255,255,255,0.08);
+          background: ${theme === 'dark' ? 'rgba(0,0,0,0.8)' : 'rgba(255,255,255,0.08)'};
           backdrop-filter: blur(8px);
-          border: 1px solid rgba(255,255,255,0.1);
-          color: #e2e8f0;
+          border: 1px solid ${theme === 'dark' ? 'rgba(255,255,255,0.1)' : 'rgba(0,0,0,0.1)'};
+          color: ${theme === 'dark' ? '#e2e8f0' : '#1f2937'};
           font-size: 11px;
           font-weight: 500;
           letter-spacing: 0.08em;
@@ -246,7 +248,7 @@ export default function OrbitLinks() {
             style={{
               marginTop: "10px",
               fontSize: "11px",
-              color: "rgba(255,255,255,0.25)",
+              color: theme === 'dark' ? "rgba(255,255,255,0.25)" : "rgba(0,0,0,0.25)",
               letterSpacing: "0.1em",
               textTransform: "uppercase",
             }}
@@ -270,11 +272,11 @@ export default function OrbitLinks() {
               style={{
                 left: `calc(50% + ${pos.x}px)`,
                 top: `calc(50% + ${pos.y}px)`,
-                background: isHovered ? link.bg : "rgba(255,255,255,0.05)",
+                background: isHovered ? link.bg : (theme === 'dark' ? 'rgba(255,255,255,0.05)' : 'rgba(0,0,0,0.05)'),
                 border: isHovered
                   ? `1.5px solid ${link.bg}`
-                  : "1.5px solid rgba(255,255,255,0.1)",
-                color: isHovered ? link.color : "rgba(255,255,255,0.55)",
+                  : `1.5px solid ${theme === 'dark' ? 'rgba(255,255,255,0.1)' : 'rgba(0,0,0,0.1)'}`,
+                color: isHovered ? link.color : (theme === 'dark' ? 'rgba(255,255,255,0.55)' : 'rgba(0,0,0,0.55)'),
                 boxShadow: isHovered
                   ? `0 0 20px ${link.bg}66, 0 0 40px ${link.bg}22`
                   : "none",
@@ -302,7 +304,7 @@ export default function OrbitLinks() {
         style={{
           marginTop: "48px",
           fontSize: "12px",
-          color: "rgba(255,255,255,0.2)",
+          color: theme === 'dark' ? "rgba(255,255,255,0.2)" : "rgba(0,0,0,0.2)",
           letterSpacing: "0.15em",
         }}
       >

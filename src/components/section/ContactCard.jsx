@@ -1,4 +1,3 @@
-
 import { Button } from "@/components/ui/button"
 import {
   Card,
@@ -12,14 +11,19 @@ import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
 import { Textarea } from "@/components/ui/textarea"
 import { useForm, ValidationError } from '@formspree/react';
-
+import { useTheme } from "@/contexts/ThemeContext";
 
 export default function ContactCard() {
+    const { theme } = useTheme();
     const [state, handleSubmit] = useForm("xaqpzkge");
     
     return (
       <div className="flex items-center justify-center">
-        <Card className="w-full max-w-sm dark">
+        <Card className={`w-full max-w-sm transition-colors duration-500 ${
+          theme === 'dark' 
+            ? 'bg-zinc-900 border-zinc-800 text-white' 
+            : 'bg-white border-gray-200 text-gray-900'
+        }`}>
           <CardHeader className="text-center">
             <CardTitle>Send Message</CardTitle>
             <CardDescription>
