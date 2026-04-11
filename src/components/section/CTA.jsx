@@ -2,18 +2,69 @@ import { ArrowDownIcon, ArrowUpIcon, Handshake, Gamepad } from "lucide-react";
 import { Button } from "../ui/button";
 import { useTheme } from "../../contexts/ThemeContext";
 import { Link } from "react-router-dom";
-import { incrementCounter, getCurrentCount } from "../../utils/Appreciate";
-import { useState, useEffect } from "react";
+import { getCurrentCount, syncPendingAppreciations } from "../../utils/Appreciate";
+import { useState, useEffect, useRef, useCallback } from "react";
+
+const APPRECIATION_POST_ID = "Likes";
 
 export default function Cta() {
     const { theme } = useTheme()
-    const [appreciateCount, setAppreciateCount] = useState(0); // start with 0
+    const [appreciateCount, setAppreciateCount] = useState(0);
+    const pendingClicks = useRef(0);
+    const syncTimer = useRef(null);
+
+    const syncToDatabase = useCallback(async () => {
+        if (pendingClicks.current === 0) {
+            return;
+        }
+
+        const clicksToSync = pendingClicks.current;
+        pendingClicks.current = 0;
+
+        const isSynced = await syncPendingAppreciations(clicksToSync, APPRECIATION_POST_ID);
+
+        // Put clicks back in the buffer if the sync fails.
+        if (!isSynced) {
+            pendingClicks.current += clicksToSync;
+        }
+    }, []);
 
     useEffect(() => {
-        getCurrentCount().then(count => {
+        getCurrentCount(APPRECIATION_POST_ID).then(count => {
             if (count !== undefined) setAppreciateCount(count);
         });
-    }, []); // runs once on mount
+    }, []);
+
+    useEffect(() => {
+        const handleTabClose = () => {
+            if (pendingClicks.current > 0) {
+                void syncToDatabase();
+            }
+        };
+
+        window.addEventListener('beforeunload', handleTabClose);
+
+        return () => {
+            window.removeEventListener('beforeunload', handleTabClose);
+            if (syncTimer.current) {
+                clearTimeout(syncTimer.current);
+            }
+            void syncToDatabase();
+        };
+    }, [syncToDatabase]);
+
+    const handleAppreciateClick = () => {
+        setAppreciateCount((prevCount) => prevCount + 1);
+        pendingClicks.current += 1;
+
+        if (syncTimer.current) {
+            clearTimeout(syncTimer.current);
+        }
+
+        syncTimer.current = setTimeout(() => {
+            void syncToDatabase();
+        }, 2000);
+    };
     
     return (
         <section className="flex flex-col items-center justify-center gap-6">
@@ -63,11 +114,7 @@ export default function Cta() {
                     theme === 'dark' 
                         ? 'bg-zinc-800 text-white hover:bg-zinc-700' 
                         : 'bg-gray-200 text-black hover:bg-gray-300'
-                }`} onClick={() => {
-                    incrementCounter().then(count => {
-                        if (count !== undefined) setAppreciateCount(count);
-                    });
-                }}>
+                }`} onClick={handleAppreciateClick}>
                     <span>Appreciate</span>
                     <span className="inline-flex items-center gap-1">{appreciateCount} <Handshake className="h-4 w-4" /></span>
                 </Button>
