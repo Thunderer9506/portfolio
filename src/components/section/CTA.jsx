@@ -82,7 +82,7 @@ export default function Cta() {
                 Let's connect.
             </p>
             <div className="flex items-center justify-center gap-4">
-                <a href="/public/resume.pdf" target="_blank" rel="noopener noreferrer" >
+                <a href="/resume.pdf" download="Resume.pdf" target="_blank" rel="noopener noreferrer" >
                 <Button className={`text-base font-medium p-5 transition-colors duration-500 ${
                     theme === 'dark' 
                         ? 'bg-white text-black hover:bg-gray-100' 
