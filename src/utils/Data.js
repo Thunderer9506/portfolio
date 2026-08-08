@@ -1,4 +1,4 @@
-const titles = ["Backend Developer", "Full Stack Developer", "Python Developer", "Automation"];
+const titles = ["AI Engineer","Backend Engineer", "Full Stack Developer", "Python Developer", "Automation"];
 
 const socialLinks = {
   linkedin: "https://www.linkedin.com",
@@ -19,21 +19,24 @@ const skillsData = {
   All: [],
   Frontend: [
     "React",
-    "JavaScript",
     "HTML",
     "CSS",
     "GSAP",
     "Tailwind",
     "Bootstrap",
     "Streamlit",
+    "Vite",
   ],
   Backend: [
+    "FastAPI",
+    "Langchain",
+    "Langgraph",
+    "Flask",
+    "Alembic",
+    "SQLAlchemy",
     "Node.js",
     "Express",
-    "Python",
-    "Flask",
     "SQLite",
-    "FastAPI",
     "PostgreSQL",
     "MongoDB",
     "Supabase",
@@ -44,7 +47,8 @@ const skillsData = {
     "NumPy",
     "Scikit-learn",
     "Matplotlib",
-    "Seaborn"
+    "Seaborn",
+    "Selenium",
   ],
   "Dev Tools": [
     "Git",
@@ -52,7 +56,8 @@ const skillsData = {
     "Docker",
     "VS Code",
     "Postman",
-    "Figma"
+    "Figma",
+    "OAuth"
   ],
   Languages: [
     "JavaScript",
@@ -65,17 +70,21 @@ const skillsData = {
     "AWS",
     "Claude",
     "Gemini",
-    "Ollama"
+    "Ollama",
+    "LM Studio",
+    "Blender",
+    "Arduino"
+
   ],
 };
 
 // Build the `All` category from every other key
 skillsData.All = Array.from(
   new Set([
-    ...skillsData.Frontend,
-    ...skillsData.Backend,
-    ...skillsData["Dev Tools"],
     ...skillsData.Languages,
+    ...skillsData.Backend,
+    ...skillsData.Frontend,
+    ...skillsData["Dev Tools"],
     ...skillsData.Other,
   ])
 );
@@ -87,9 +96,8 @@ const experience = {
     location: "Gurgaon (Remote)",
     logo: "/experience/unifiedmentor_logo.jpg",
     description: [
-      "Built 5+ end-to-end ML web apps — vehicle prediction, fraud detection, heart disease, forest cover, and animal classification with full frontend + model integration.",
-      "Covered the complete ML pipeline — data preprocessing, model training, and Flask-based deployment across diverse real-world domains.",
-      "Completed a certified ML internship — gaining professional exposure to machine learning workflows beyond personal projects."
+      "Independently designed and shipped 5 end-to-end ML pipelines, covering preprocessing, training, evaluation, and Streamlit-based deployment.",
+      "Applied supervised learning algorithms (regression, classification, ensemble methods) with Scikit-learn, NumPy, and Pandas, automating visualization with Matplotlib and Seaborn.",
     ],
   },
   "Online Proctor Exam System": {
@@ -98,8 +106,8 @@ const experience = {
     location: "Greater Noida",
     logo: "",
     description: [
-      "Led a team to develop an online proctoring system with real-time monitoring capabilities.",
-      "Implemented AI-powered cheating detection using computer vision and behavioral analysis.",
+      "Led a team of 5 to build an AI-powered exam proctoring system (Flask, OpenCV, Socket.IO, MongoDB) with real-time face detection via WebSocket streams to flag tab switches and multiple faces.",
+      "Implemented role-based access control, bcrypt authentication, and an admin dashboard with live violation analytics",
       "Designed scalable architecture to handle 1000+ concurrent exam sessions.",
     ],
   }
@@ -109,7 +117,7 @@ const education = [
   {
     institution: "IILM University",
     degree: "B.Tech in CSE Specialization in AI/ML",
-    duration: "2024 - Present",
+    duration: "2024 - 2028",
     logo: "/education/iilm.jpg",
   },
   {
@@ -122,7 +130,14 @@ const education = [
 
 const projects = [
   {
-    id: 1,
+    title: "Dev Mind",
+    description: "Dev Mind is an intelligent, agentic system designed to autonomously analyze GitHub repositories for security vulnerabilities, propose fixes, and automatically create Pull Requests with the corrected code. It leverages a sophisticated multi-layered architecture combining LangGraph for workflow orchestration and FastAPI for high-performance API handling.",
+    image: "project/dev-mind.png",
+    technologies: ["FastAPI", "Groq", "Langgraph", "GithubAPI", "PostgreSQL", "Docker"],
+    github: "https://github.com/Thunderer9506/Dev-Mind",
+    liveDemo: "https://devmin.streamlit.app/"
+  },
+  {
     title: "Blog Dojo",
     description: "BlogDojo is a simple yet elegant blog web application built with Flask and Postgresql. Designed as a personal learning project, BlogDojo lets users create, edit, and view rich-text blog posts using a Quill-powered editor.",
     image: "project/blog-dojo.png",
@@ -131,7 +146,6 @@ const projects = [
     liveDemo: "https://blogdojo.onrender.com/"
   },
   {
-    id: 2,
     title: "Attendance Management System",
     description: "Uses AI Face recognition to identify person and mark his/her attendance and this software made using tkinter give you full control of the database",
     image: "/project/attendance-system.png",
@@ -140,7 +154,6 @@ const projects = [
     liveDemo: null
   },
   {
-    id: 3,
     title: "Animal Classification",
     description: "A simple yet powerful web application built with Streamlit to classify animal images using a custom-trained YOLOv8 model. Upload an image and see the model predict which animal it is!",
     image: "/project/animal-classification.png",
@@ -149,7 +162,6 @@ const projects = [
     liveDemo: "https://thunderer9506-animal-classification-website-home-ao1kf2.streamlit.app/"
   },
   {
-    id: 4,
     title: "Pokédex",
     description: "A modern Pokédex web app built with React and Vite. Instantly browse, search, and explore the first 151 Pokémon with detailed stats, types, and moves. Fast, responsive, and easy to use!",
     image: "/project/pokedex.png",
@@ -158,7 +170,6 @@ const projects = [
     liveDemo: "https://pokemon-search-webapp.netlify.app/"
   },
   {
-    id: 5,
     title: "Quiz Game V3",
     description: "A modern, full-stack quiz application powered by AI that generates dynamic questions, manages user authentication, handles payments, and provides a complete quiz experience with real-time evaluation.",
     image: "/project/quiz-game.png",

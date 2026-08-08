@@ -53,7 +53,7 @@ export default function Experience() {
 
               <ul className="mt-3 space-y-2 text-sm">
                 {(details.description || []).map((resp, index) => (
-                  <li key={index} className={`list-disc m-5 transition-colors duration-500 ${theme === 'dark' ? 'text-gray-300' : 'text-gray-700'}`}>{resp}</li>
+                  <li key={index} className={`list-disc m-3 transition-colors duration-500 ${theme === 'dark' ? 'text-gray-300' : 'text-gray-700'}`}>{resp}</li>
                 ))}
               </ul>
             </div>

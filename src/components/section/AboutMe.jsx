@@ -14,15 +14,13 @@ export default function AboutMe() {
             <p  className={`leading-relaxed transition-colors duration-500 animate-fadeInUp animate-delay-200 font-body text-sm sm:text-base ${theme === 'dark' ? 'text-gray-300' : 'text-gray-700'}`}
                 style={{ lineHeight: '1.75' }}
             >
-                Hey, I'm Shaurya Srivastava — a CS student at IILM University, Greater Noida, who spends way too much time thinking about how things work under the hood.
-                <br /><br />
-                Python is my language of choice, I speak JavaScript when the frontend demands it, and C++ only comes out when LeetCode is involved. My current obsession is recreational programming — building things like Git and databases from scratch, not because anyone asked me to, but because understanding why something works is more satisfying than just knowing that it does.
-                <br /><br />
-                I care about architecture more than I probably should. If a system isn't clean, predictable, and built to last, it's going to bother me — and I'm going to fix it. I like building things that solve real problems, not just things that look good in a README.
-                <br /><br />
-                When I'm not deep in a rabbit hole, I'm traveling somewhere new, halfway through an anime I told myself I'd finish in a weekend, or losing at a video game I swore I'd get better at.
-                <br /><br />
-                Currently studying, building, and open to internships where the work actually matters.
+                I build backend systems and AI agents that do real work not demos. As a B.Tech CSE student (2028), my core strength is Python backend engineering: FastAPI, Flask, PostgreSQL, Redis, designing APIs and data layers that mirror production systems.
+                <br></br><br></br>
+                My most recent build, DevMind, is a multi-agent platform (LangGraph + FastAPI) that autonomously ingests GitHub repos, triages security vulnerabilities with a dual-LLM pipeline, and opens Pull Requests after human approval with a full auth/session/checkpointing layer behind it. It's the clearest expression of where I want to keep going: orchestrating models inside real software architecture, not just calling an API.
+                <br></br><br></br>
+                Other systems I've shipped: a Redis-buffered batch-processing backend that cut DB writes ~99% under simulated viral traffic, a full-stack AI quiz platform with payments and webhook handling, and a real-time exam proctoring system built with a 5-person team.
+                <br></br><br></br>
+                I care about depth over buzzwords, understanding how the tools I use actually work, not just that they work. Currently prepping for placements, grinding DSA, and looking for backend/AI engineering internships where the work has real stakes.
             </p>
         </div>
     )

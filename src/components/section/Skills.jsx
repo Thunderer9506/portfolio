@@ -47,7 +47,7 @@ export default function Skills() {
           ))}
         </div>
 
-        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3">
+        <div className="max-h-96 overflow-y-auto grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3">
           {filteredSkills.length > 0 ? (
             filteredSkills.map((skill) => (
               <Button
