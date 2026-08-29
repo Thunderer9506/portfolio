@@ -44,3 +44,4 @@ packages/react-devtools-timeline/dist
 
 # custom
 .env
+/CLAUDE.md
